@@ -2,9 +2,3 @@
 // SPDX-License-Identifier: LGPL-3.0-or-later
 
 export module creep:data_structure.binary_tree;
-
-export import :data_structure.binary_tree.avl_tree;
-export import :data_structure.binary_tree.cartesian_tree;
-export import :data_structure.binary_tree.red_black_tree;
-export import :data_structure.binary_tree.scapegoat_tree;
-export import :data_structure.binary_tree.treap;

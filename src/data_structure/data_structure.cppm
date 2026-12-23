@@ -14,7 +14,7 @@ export import :data_structure.linked_list;
 export import :data_structure.partial_sum;
 export import :data_structure.queue;
 export import :data_structure.segment_tree;
-export import :data_structure.skip_list;
+export import :data_structure.self_balancing;
 export import :data_structure.sparse_table;
 export import :data_structure.stack;
 export import :data_structure.string;
