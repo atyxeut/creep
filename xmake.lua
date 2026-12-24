@@ -1,7 +1,7 @@
 -- SPDX-FileCopyrightText: 2026 atyxeut <atyxeut@outlook.com>
 -- SPDX-License-Identifier: GPL-3.0-or-later
 
-set_xmakever("3.1.2")
+set_xmakever("3.1.3")
 set_project("creep")
 set_languages("cxx26")
 
