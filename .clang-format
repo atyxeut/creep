@@ -12,9 +12,9 @@ MaxEmptyLinesToKeep: 1
 LineEnding: LF
 RemoveEmptyLinesInUnwrappedLines: true
 KeepEmptyLines:
-  AtEndOfFile: false
-  AtStartOfBlock: true
-  AtStartOfFile: false
+    AtEndOfFile: false
+    AtStartOfBlock: true
+    AtStartOfFile: false
 BreakAdjacentStringLiterals: true
 SortUsingDeclarations: Never
 
@@ -36,35 +36,35 @@ PenaltyReturnTypeOnItsOwnLine: 5000
 AlignTrailingComments: Leave
 SpacesBeforeTrailingComments: 1
 SpacesInLineCommentPrefix:
-  Minimum: 1
-  Maximum: -1
+    Minimum: 1
+    Maximum: -1
 
 #preprocesser / macro
 IndentPPDirectives: BeforeHash
 AlignConsecutiveMacros:
-  Enabled: false
-  AcrossComments: false
+    Enabled: false
+    AcrossComments: false
 AlignEscapedNewlines: LeftWithLastLine
 SortIncludes: CaseInsensitive
 
 # declaration / initialization / assignment
 AlignConsecutiveDeclarations:
-  Enabled: false
-  AcrossEmptyLines: false
-  AcrossComments: false
+    Enabled: false
+    AcrossEmptyLines: false
+    AcrossComments: false
 AlignConsecutiveAssignments:
-  Enabled: false
-  AcrossEmptyLines: false
-  AcrossComments: false
-  AlignCompound: true
-  PadOperators: true
+    Enabled: false
+    AcrossEmptyLines: false
+    AcrossComments: false
+    AlignCompound: true
+    PadOperators: true
 IntegerLiteralSeparator:
-  Decimal: 3
-  DecimalMinDigitsInsert: 10
-  Binary: 4
-  BinaryMinDigitsInsert: 8
-  Hex: 2
-  HexMinDigitsInsert: 4
+    Decimal: 3
+    DecimalMinDigitsInsert: 10
+    Binary: 4
+    BinaryMinDigitsInsert: 8
+    Hex: 2
+    HexMinDigitsInsert: 4
 PointerAlignment: Left
 ReferenceAlignment: Left
 AlignArrayOfStructures: Right
@@ -72,7 +72,7 @@ AlignArrayOfStructures: Right
 # operator
 AlignOperands: Align
 BreakBinaryOperations:
-  Default: Never
+    Default: Never
 BreakBeforeBinaryOperators: NonAssignment
 BreakBeforeTernaryOperators: true
 
@@ -83,10 +83,10 @@ IndentCaseLabels: true
 IndentCaseBlocks: false
 AllowShortCaseLabelsOnASingleLine: true
 AlignConsecutiveShortCaseStatements:
-  Enabled: true
-  AlignCaseColons: false
-  AcrossEmptyLines: false
-  AcrossComments: false
+    Enabled: true
+    AlignCaseColons: false
+    AcrossEmptyLines: false
+    AcrossComments: false
 AllowShortLoopsOnASingleLine: false
 IndentGotoLabels: false
 
@@ -94,9 +94,9 @@ IndentGotoLabels: false
 AlignAfterOpenBracket: BlockIndent
 AllowShortFunctionsOnASingleLine: Inline
 PackArguments:
-  BinPack: BinPack
+    BinPack: BinPack
 PackParameters:
-  BinPack: BinPack
+    BinPack: BinPack
 AllowAllArgumentsOnNextLine: true
 AllowAllParametersOfDeclarationOnNextLine: true
 BreakAfterAttributes: Leave
@@ -118,8 +118,8 @@ SpaceBeforeCtorInitializerColon: true
 BreakInheritanceList: BeforeColon
 SpaceBeforeInheritanceColon: true
 AlignConsecutiveBitFields:
-  Enabled: true
-  AcrossComments: true
+    Enabled: true
+    AcrossComments: true
 BitFieldColonSpacing: Both
 AllowShortEnumsOnASingleLine: true
 SpaceBeforeEnumUnderlyingTypeColon: true
@@ -154,25 +154,25 @@ BreakBeforeCloseBracketSwitch: true
 
 BreakBeforeBraces: Custom
 BraceWrapping:
-  AfterControlStatement: Never
-  AfterExternBlock: false
-  AfterFunction: false
-  AfterClass: false
-  AfterStruct: false
-  AfterUnion: false
-  AfterEnum: false
-  BeforeLambdaBody: false
-  BeforeElse: false
-  BeforeCatch: false
-  SplitEmptyFunction: false
-  SplitEmptyRecord: true
-  SplitEmptyNamespace: false
+    AfterControlStatement: Never
+    AfterExternBlock: false
+    AfterFunction: false
+    AfterClass: false
+    AfterStruct: false
+    AfterUnion: false
+    AfterEnum: false
+    BeforeLambdaBody: false
+    BeforeElse: false
+    BeforeCatch: false
+    SplitEmptyFunction: false
+    SplitEmptyRecord: true
+    SplitEmptyNamespace: false
 
 Cpp11BracedListStyle: true
 BinPackLongBracedList: true
 SpaceBeforeCpp11BracedList: true
 SpaceBeforeParens: Custom
 SpaceBeforeParensOptions:
-  AfterControlStatements: true
-  AfterRequiresInClause: true
-  AfterRequiresInExpression: false
+    AfterControlStatements: true
+    AfterRequiresInClause: true
+    AfterRequiresInExpression: false
